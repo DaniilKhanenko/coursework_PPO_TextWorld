@@ -1,0 +1,27 @@
+{
+  "setup": "tfidf_bigrams",
+  "seed": 11,
+  "config": {
+    "total_steps": 16384,
+    "rollout_steps": 256,
+    "batch_size": 64,
+    "epochs": 4,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "entropy_coef": 0.02,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "hidden": 64,
+    "max_steps": 30
+  },
+  "encoder_dim": 1701,
+  "train_seconds": 55.819013124972116,
+  "steps_per_second": 293.5200585384442,
+  "trainable_parameters": 452226,
+  "first_step_ok": true,
+  "first_update_ok": true,
+  "step": 16384,
+  "status": "complete"
+}

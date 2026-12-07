@@ -1,0 +1,14 @@
+textworld==1.7.0
+numpy==1.26.4
+scikit-learn==1.6.1
+pandas==2.2.3
+joblib==1.4.2
+torch==2.6.0
+sentence-transformers==3.4.1
+transformers==4.49.0
+matplotlib==3.10.1
+scipy==1.17.1
+nbconvert==7.16.6
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.29.5

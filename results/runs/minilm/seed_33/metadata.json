@@ -1,0 +1,25 @@
+{
+  "setup": "minilm",
+  "seed": 33,
+  "config": {
+    "total_steps": 16384,
+    "rollout_steps": 256,
+    "batch_size": 64,
+    "epochs": 4,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "entropy_coef": 0.02,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "hidden": 64,
+    "max_steps": 30
+  },
+  "encoder_dim": 384,
+  "train_seconds": 44.33808637497714,
+  "steps_per_second": 369.5242925334404,
+  "trainable_parameters": 115074,
+  "first_step_ok": true,
+  "first_update_ok": true
+}
